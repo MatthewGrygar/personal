@@ -29,15 +29,15 @@ const pt = (kcs: string, tcs: string, ken: string, ten: string): Point => ({ k: 
 
 export const JOBS: Job[] = [
   {
-    key: "trask",
-    year: "2025",
-    dates: { cs: <>01/2025 – <em>současnost</em></>, en: <>Jan 2025 – <em>present</em></> },
+    key: "trask-dms",
+    year: "2026",
+    dates: { cs: <>04/2026 - <em>současnost</em></>, en: <>Apr 2026 - <em>present</em></> },
     current: true,
     company: same("Trask"),
-    role: same("System Engineer"),
+    role: same("System Engineer · Application Operations & Change Management"),
     summary: {
-      cs: "Provoz podnikových IBM řešení pro banky – odpovědnost za chod služby, incidenty, změny a komunikaci se zákazníkem.",
-      en: "Operating enterprise IBM solutions for banks – accountable for service health, incidents, changes and customer communication.",
+      cs: "Provoz dokumentového systému (DMS) pro MONETA Money Bank end to end - incidenty, změny a týdenní status služby pro vedení banky.",
+      en: "Running the document management system (DMS) for MONETA Money Bank end to end - incidents, changes and a weekly service status for bank management.",
     },
     badge: {
       cs: "Regulované bankovní prostředí se zvýšenými požadavky na bezpečnost, dostupnost služeb a řízení provozních změn.",
@@ -45,10 +45,10 @@ export const JOBS: Job[] = [
     },
     subs: [
       {
-        head: { title: { cs: "DMS / MONETA", en: "DMS / MONETA Money Bank" }, dates: { cs: "04/2026 – současnost", en: "Apr 2026 – present" } },
+        head: { title: { cs: "DMS / MONETA Money Bank", en: "DMS / MONETA Money Bank" }, dates: { cs: "04/2026 - současnost", en: "Apr 2026 - present" } },
         intro: {
-          cs: "Odpovídám za provoz enterprise DMS řešení na technologiích IBM pro MONETA Money Bank – za chod služby, řešení incidentů, provozní změny a pravidelný status pro management banky.",
-          en: "I’m accountable for operating an enterprise DMS solution built on IBM technologies for MONETA Money Bank – service health, incident resolution, production changes and a regular status for the bank’s management.",
+          cs: "Provoz dokumentového systému (DMS) pro MONETA Money Bank end to end - L2/L3 incidenty a root cause analýza (RHEL, IBM Db2), koordinace změn s vývojem a každý týden status, report a roadmapa služby pro vedení banky.",
+          en: "Running the document management system (DMS) for MONETA Money Bank end to end - L2/L3 incidents and root cause analysis (RHEL, IBM Db2), change coordination with development, weekly service status, reporting and roadmap for bank management.",
         },
         points: [
           pt("Provoz služby a reporting", "týdenní report a status pro management banky, roadmapa provozu, prioritizace požadavků.",
@@ -60,15 +60,32 @@ export const JOBS: Job[] = [
         ],
         tags: ["Service Reporting", "Incident & Problem Mgmt", "Change Management", "RCA", "Stakeholder Management", "IBM Db2 · RHEL"],
       },
+    ],
+  },
+  {
+    key: "trask-iam",
+    year: "2025",
+    dates: { cs: "01/2025 - 03/2026", en: "Jan 2025 - Mar 2026" },
+    company: same("Trask"),
+    role: same("System Engineer · Identity & Access Management"),
+    summary: {
+      cs: "Provoz IAM / IGA pro ČSOB na platformě IBM - recertifikace, SoD a procesy joiner-mover-leaver.",
+      en: "IAM / IGA operations for ČSOB on the IBM platform - recertification campaigns, SoD and joiner-mover-leaver processes.",
+    },
+    badge: {
+      cs: "Regulované bankovní prostředí se zvýšenými požadavky na bezpečnost a řízení přístupů.",
+      en: "Regulated banking environment with heightened requirements for security and access control.",
+    },
+    subs: [
       {
-        head: { title: same("IDM / ČSOB"), dates: { cs: "01/2025 – 03/2026", en: "Jan 2025 – Mar 2026" } },
+        head: { title: same("IDM / ČSOB"), dates: { cs: "01/2025 - 03/2026", en: "Jan 2025 - Mar 2026" } },
         intro: {
-          cs: "Provoz a rozvoj správy identit a přístupů (IAM / IGA) v ČSOB na platformě IBM – od plošných recertifikací oprávnění po instalace, upgrady a integrace s cílovými systémy.",
-          en: "Running and developing identity and access management (IAM / IGA) at ČSOB on the IBM platform – from bank-wide access recertifications to installs, upgrades and integrations with target systems.",
+          cs: "Provoz IAM / IGA pro ČSOB: IBM ISVG / ISIM, TDI / SDI, LDAP, Active Directory, WebSphere, IBM Db2. Recertifikace, SoD a procesy joiner-mover-leaver.",
+          en: "IAM / IGA operations for ČSOB - IBM ISVG / ISIM, TDI / SDI, LDAP, Active Directory, WebSphere, IBM Db2; recertification campaigns, SoD and joiner-mover-leaver processes.",
         },
         points: [
-          pt("IGA provoz", "plošné recertifikace a revize oprávnění a rolí, joiner/mover/leaver, konflikty oprávnění (SoD).",
-            "IGA operations", "bank-wide recertifications, entitlement and role reviews, joiner/mover/leaver, SoD conflicts."),
+          pt("IGA provoz", "plošné recertifikace a revize oprávnění a rolí, joiner-mover-leaver, konflikty oprávnění (SoD).",
+            "IGA operations", "bank-wide recertifications, entitlement and role reviews, joiner-mover-leaver, SoD conflicts."),
           pt("Platforma IBM IAM", "instalace a upgrady ISVG, ISIM, Db2, LDAP a WebSphere; integrace s AD a cílovými systémy.",
             "IBM IAM platform", "installs and upgrades of ISVG, ISIM, Db2, LDAP and WebSphere; integration with AD and target systems."),
           pt("Dodavatel a zákazník", "řešení případů s podporou IBM, upřesňování požadavků se zákazníkem.",
