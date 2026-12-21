@@ -28,8 +28,8 @@ export function Hero() {
               </p>
               <p className={s.lead}>
                 <L
-                  cs="IT Service & Operations profesionál s 5 lety provozu kritických služeb v bankách a státní správě. Vedu P1 / Major incidenty, koordinuji změny, týmy a dodavatele, hlídám SLA a navrhuji procesy podpory. Specializace na Identity & Access Management. Mířím na role Technical / Business Service Owner."
-                  en="IT service & operations professional with 5 years running critical services in banking and the public sector. I lead P1 / major incidents, coordinate changes, teams and vendors, keep SLAs and design support processes. IAM specialist targeting Technical / Business Service Owner roles."
+                  cs="IT Service & Operations profesionál s 5 lety provozu kritických služeb v bankách a státní správě. Vedu P1 / Major incidenty, koordinuji změny, týmy a dodavatele, hlídám SLA a navrhuji procesy podpory. Specializace na Identity & Access Management. Do budoucna mě láká role Technical / Business Service Owner."
+                  en="IT service & operations professional with 5 years running critical services in banking and the public sector. I lead P1 / major incidents, coordinate changes, teams and vendors, keep SLAs and design support processes. IAM specialist. Looking ahead to Technical / Business Service Owner roles."
                 />
               </p>
             </div>

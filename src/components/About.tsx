@@ -2,7 +2,7 @@ import { L, type Bi } from "./L";
 import s from "./About.module.css";
 
 const FIGS: { fig: Bi; short?: string; unit: Bi; text: Bi }[] = [
-  { fig: { cs: "4+", en: "4+" }, unit: { cs: "roky", en: "years" }, text: { cs: "provozu a podpory kritických služeb v bankách a státní správě.", en: "of operating and supporting critical services in banking and the public sector." } },
+  { fig: { cs: "5", en: "5" }, unit: { cs: "let", en: "years" }, text: { cs: "provozu a podpory kritických služeb v bankách a státní správě.", en: "of operating and supporting critical services in banking and the public sector." } },
   { fig: { cs: "~10", en: "~10" }, unit: { cs: "P1 incidentů", en: "P1s" }, text: { cs: "velkých výpadků, jejichž řešení jsem vedl od eskalace po obnovu služby.", en: "major outages I led from escalation to service restoration." } },
   { fig: { cs: "300+", en: "300+" }, unit: { cs: "boxů", en: "lockers" }, text: { cs: "výdejní síť, kde jsem navrhl model podpory L0–L3 se SLA a eskalacemi.", en: "parcel network where I designed an L0–L3 support model with SLAs." } },
   {

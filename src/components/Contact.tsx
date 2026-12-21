@@ -95,13 +95,13 @@ export function Contact() {
   return (
     <section id="kontakt" className="sec inv" aria-labelledby="h-kontakt">
       <div className="wrap">
-        <h2 id="h-kontakt" className={`h2 ${s.title}`}><L cs="Máte projekt, který potřebuje rozhýbat?" en="Got a project that needs moving?" /></h2>
+        <h2 id="h-kontakt" className={`h2 ${s.title}`}><L cs="Ozvěte se" en="Let’s talk" /></h2>
         <div className={s.cols}>
           <div className={s.left}>
             <p className={s.lead}>
               <L
-                cs="Hledám roli Technical / Business Service Ownera, kde ponesu odpovědnost za chod služby – SLA, reporting a roadmapu, řízení incidentů a změn i spolupráci s dodavateli. Nejbližší mi je Identity & Access Management. Praha, hybrid i remote, na IČO i HPP. Pokud řešíte něco podobného, rád si poslechnu, co potřebujete."
-                en="I’m looking for a Technical / Business Service Owner role where I own the health of a service – SLAs, reporting and the roadmap, incident and change management, and working with vendors. Identity & Access Management is my specialism. Prague, hybrid or remote, as a contractor or employee. If you’re working on something similar, I’d be glad to hear what you need."
+                cs="Aktuálně se v Trasku starám o provoz kritické služby pro banku. Do budoucna mě láká role Technical / Business Service Ownera nebo IT Service Managera - odpovědnost za chod služby, SLA, reporting a roadmapu. Aktivně nehledám, ale pokud řešíte něco podobného, rád si poslechnu, co potřebujete. Praha, hybrid i remote, na IČO i HPP."
+                en="At Trask I currently look after the operations of a critical service for a bank. Looking ahead, I’m drawn to Technical / Business Service Owner or IT Service Manager roles - owning the health of a service, SLAs, reporting and the roadmap. I’m not actively looking, but if you’re working on something similar, I’d be glad to hear what you need. Prague, hybrid or remote, as a contractor or employee."
               />
             </p>
             <div className={s.contact}>
