@@ -4,8 +4,8 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from "
 export type Lang = "cs" | "en";
 
 const DESCRIPTION: Record<Lang, string> = {
-  cs: "Matthew Grygar, Praha. Propojuji lidi, technologie a nápady do funkčních výsledků – projektové a provozní řízení, klientská spolupráce, IT a digitální služby.",
-  en: "Matthew Grygar, Prague. I connect people, technology and ideas into results that work: project and operations management, client work, IT and digital services.",
+  cs: "Matthew Grygar, Praha. IT Service & Operations v bankách a státní správě: Major Incident Management, změny, SLA a IAM. Otevřený rolím Service Owner.",
+  en: "Matthew Grygar, Prague. IT Service & Operations in banking and eGovernment: Major Incident Management, change, SLAs and IAM. Open to Service Owner roles.",
 };
 
 const LangContext = createContext<{ lang: Lang; setLang: (l: Lang) => void }>({ lang: "cs", setLang: () => {} });

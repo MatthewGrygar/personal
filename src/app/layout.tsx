@@ -13,7 +13,7 @@ const archivo = Archivo({
 const inter = Inter_Tight({ subsets: ["latin", "latin-ext"], variable: "--font-inter", display: "swap" });
 
 const description =
-  "Matthew Grygar, Praha. IT Service & Operations – provoz kritických služeb v bankách a státní správě, P1 / Major incidenty, změny, SLA a Identity & Access Management. Mířím na role Technical / Business Service Owner.";
+  "Matthew Grygar, Praha. IT Service & Operations v bankách a státní správě: Major Incident Management, změny, SLA a IAM. Otevřený rolím Service Owner.";
 
 export const viewport: Viewport = {
   width: "device-width",
