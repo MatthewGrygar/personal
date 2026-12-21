@@ -330,6 +330,12 @@ export function Experience() {
             );
           })}
         </ol>
+        <div className={s.certs}>
+          <h3 className={s.skillsH} id="h-certs"><L cs="Certifikace" en="Certifications" /></h3>
+          <ul className={s.tags} aria-labelledby="h-certs">
+            <li><L cs="Kurz kybernetické bezpečnosti - NÚKIB (11/2026)" en="Cybersecurity course - NÚKIB (11/2026)" /></li>
+          </ul>
+        </div>
       </div>
     </section>
   );

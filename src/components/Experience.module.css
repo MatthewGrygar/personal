@@ -84,3 +84,6 @@
   .body { grid-column: 1; }
   .year { font-size: 44px; }
 }
+
+/* certifications: one quiet line under the job list */
+.certs { margin-top: 48px; display: flex; flex-direction: column; gap: 12px; }
