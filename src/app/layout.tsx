@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo, Inter_Tight } from "next/font/google";
+import { LINKEDIN } from "@/components/site";
 import "./globals.css";
 
 // Variable font: weights 300–900 plus the width axis (the headings run extended, up to 125 %).
@@ -49,11 +50,26 @@ export const metadata: Metadata = {
 // and applies the saved language so English visitors never see a Czech flash.
 const boot = `(function(){var d=document.documentElement;d.classList.add('js');try{if(localStorage.getItem('mg-lang')==='en'){d.classList.add('en');d.lang='en'}}catch(e){}})()`;
 
+// schema.org Person for search engines; no e-mail on purpose (spam).
+const person = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Matthew Grygar",
+  url: "https://matthewgrygar.com/",
+  image: "https://matthewgrygar.com/images/portrait.jpg",
+  jobTitle: "System Engineer",
+  worksFor: { "@type": "Organization", name: "Trask" },
+  address: { "@type": "PostalAddress", addressLocality: "Praha", addressCountry: "CZ" },
+  knowsAbout: ["IT Service Management", "Major Incident Management", "Change Management", "Identity & Access Management", "ITIL"],
+  sameAs: [LINKEDIN, "https://grailseries.cz/"],
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="cs" className={`${archivo.variable} ${inter.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: boot }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
       </head>
       <body>{children}</body>
     </html>
