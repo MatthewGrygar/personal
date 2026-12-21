@@ -40,7 +40,7 @@ export function Hero() {
               </p>
               <p className="sr"><L cs="Kam směřuji:" en="Where I’m heading:" /></p>
               <ul className={s.dirList}>
-                <li><L cs="Service ownership – SLA, reporting, roadmapa" en="Service ownership – SLAs, reporting, roadmap" /></li>
+                <li><L cs="Service ownership - SLA, reporting, roadmapa" en="Service ownership - SLAs, reporting, roadmap" /></li>
                 <li>Major Incident & Problem Management</li>
                 <li><L cs="Change Management a koordinace dodavatelů" en="Change Management & vendor coordination" /></li>
                 <li>Identity & Access Management (IAM / IGA)</li>

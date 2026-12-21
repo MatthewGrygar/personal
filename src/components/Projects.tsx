@@ -13,8 +13,8 @@ const PROJECTS: Project[] = [
     title: same("Grail Series"),
     tags: { cs: "Komunita · organizace · partnerství", en: "Community · organisation · partnerships" },
     body: {
-      cs: "Turnajová série pro komunitu Duel Commanderu, kterou vedu od nápadu po realizaci – od konceptu a identity přes komunikaci s partnery až po produkci jednotlivých akcí. Zatím 7 turnajů.",
-      en: "A tournament series for the Czech Duel Commander community that I lead from idea to delivery – from the concept and identity through partner relationships to producing each event. 7 events so far.",
+      cs: "Turnajová série pro komunitu Duel Commanderu, kterou vedu od nápadu po realizaci - od konceptu a identity přes komunikaci s partnery až po produkci jednotlivých akcí. Zatím 7 turnajů.",
+      en: "A tournament series for the Czech Duel Commander community that I lead from idea to delivery - from the concept and identity through partner relationships to producing each event. 7 events so far.",
     },
     num: "160+",
     label: { cs: "unikátních hráčů", en: "unique players" },
@@ -25,8 +25,8 @@ const PROJECTS: Project[] = [
     title: same("MtG DC ELO Ranking System"),
     tags: { cs: "Digitální produkt · data · komunita", en: "Digital product · data · community" },
     body: {
-      cs: "Webová aplikace s žebříčkem ELO pro stejnou komunitu – mám na starosti produkt, data i provoz, aby hráči mohli sledovat svůj dlouhodobý vývoj.",
-      en: "A web app with an ELO leaderboard for the same community – I own the product, the data and the operations, so players can follow their progress over time.",
+      cs: "Webová aplikace s žebříčkem ELO pro stejnou komunitu - mám na starosti produkt, data i provoz, aby hráči mohli sledovat svůj dlouhodobý vývoj.",
+      en: "A web app with an ELO leaderboard for the same community - I own the product, the data and the operations, so players can follow their progress over time.",
     },
     num: "430+",
     label: { cs: "hráčů v žebříčku", en: "players in the ranking" },

@@ -98,24 +98,24 @@ export const JOBS: Job[] = [
   {
     key: "ox",
     year: "2024",
-    dates: { cs: "02/2024 – 09/2025", en: "Feb 2024 – Sep 2025" },
+    dates: { cs: "02/2024 - 09/2025", en: "Feb 2024 - Sep 2025" },
     company: same("OX Point"),
     role: same("Senior Application Support Specialist"),
     summary: {
-      cs: "Aplikační provoz a L2/L3 podpora zákaznické služby – sítě 300+ výdejních boxů, kde je každý výpadek vidět okamžitě.",
+      cs: "Aplikační provoz a L2/L3 podpora zákaznické služby - sítě 300+ výdejních boxů, kde je každý výpadek vidět okamžitě.",
       en: "Application operations and L2/L3 support of a customer-facing network of 300+ parcel lockers, where every outage is visible at once.",
     },
     subs: [
       {
         intro: {
-          cs: "Odpovídal jsem za aplikační provoz a stabilitu platformy obsluhující síť více než 300 výdejních boxů. Vedl jsem řešení P1 incidentů, koordinoval technické týmy a dodavatele a navrhl model podpory L0–L3 se SLA a eskalacemi.",
-          en: "I was responsible for application operations and the stability of the platform running a network of 300+ parcel lockers. I led P1 incident resolution, coordinated technical teams and vendors, and designed an L0–L3 support model with SLAs and escalations.",
+          cs: "Odpovídal jsem za aplikační provoz a stabilitu platformy obsluhující síť více než 300 výdejních boxů. Vedl jsem řešení P1 incidentů, koordinoval technické týmy a dodavatele a navrhl model podpory L0-L3 se SLA a eskalacemi.",
+          en: "I was responsible for application operations and the stability of the platform running a network of 300+ parcel lockers. I led P1 incident resolution, coordinated technical teams and vendors, and designed an L0-L3 support model with SLAs and escalations.",
         },
         points: [
           pt("Major Incident Management", "vedení P1 incidentů od eskalace po obnovu služby, krizové hovory a pohotovostní režim.",
             "Major incident management", "leading P1s from escalation to restoration, crisis calls, on-call duty."),
-          pt("Návrh modelu podpory L0–L3", "odpovědnosti, kompetence, SLA a eskalační postupy, s částečným zavedením do praxe.",
-            "L0–L3 support model design", "responsibilities, competencies, SLAs and escalation paths, partly rolled out."),
+          pt("Návrh modelu podpory L0-L3", "odpovědnosti, kompetence, SLA a eskalační postupy, s částečným zavedením do praxe.",
+            "L0-L3 support model design", "responsibilities, competencies, SLAs and escalation paths, partly rolled out."),
           pt("Koordinace týmů a dodavatelů", "řízení spolupráce technických týmů a dodavatelů; Jira pro SLA, reporting a automatizaci.",
             "Team & vendor coordination", "coordinated technical teams and vendors; Jira for SLA tracking, reporting and automation."),
         ],
@@ -126,12 +126,12 @@ export const JOBS: Job[] = [
   {
     key: "nakit",
     year: "2022",
-    dates: { cs: "11/2022 – 03/2024", en: "Nov 2022 – Mar 2024" },
+    dates: { cs: "11/2022 - 03/2024", en: "Nov 2022 - Mar 2024" },
     company: same("NAKIT"),
     role: same("Application Operations Specialist → Senior IT Platform Specialist"),
     summary: {
-      cs: "Provoz Portálu občana a přihlašovacích (identitních) služeb eGovernmentu – služeb pro miliony uživatelů.",
-      en: "Operations of the Czech Citizen Portal and eGovernment login (identity) services – used by millions of citizens.",
+      cs: "Provoz Portálu občana a přihlašovacích (identitních) služeb eGovernmentu - služeb pro miliony uživatelů.",
+      en: "Operations of the Czech Citizen Portal and eGovernment login (identity) services - used by millions of citizens.",
     },
     badge: {
       cs: "Provoz státních digitálních služeb se zvýšenými požadavky na bezpečnost, ochranu informací a vysokou dostupnost.",
@@ -139,7 +139,7 @@ export const JOBS: Job[] = [
     },
     subs: [
       {
-        head: { title: same("Senior IT Platform Specialist"), dates: { cs: "05/2023 – 03/2024", en: "May 2023 – Mar 2024" } },
+        head: { title: same("Senior IT Platform Specialist"), dates: { cs: "05/2023 - 03/2024", en: "May 2023 - Mar 2024" } },
         intro: {
           cs: "Zodpovídal jsem za koordinaci řešení závažných provozních incidentů Portálu občana a souvisejících služeb. Při kritických výpadcích jsem vedl krizové hovory, propojoval technické týmy a externí partnery a koordinoval obnovu služeb s vysokými nároky na dostupnost a dodržování SLA.",
           en: "I was responsible for coordinating the resolution of major operational incidents affecting the Citizen Portal and related services. During critical outages I led crisis calls, connected technical teams and external partners, and coordinated the recovery of services with demanding availability and SLA requirements.",
@@ -159,14 +159,14 @@ export const JOBS: Job[] = [
         tags: ["Major Incident Management", "SLA Management", "Stakeholder Communication", "Vendor Management", "Service Monitoring"],
       },
       {
-        head: { title: same("Application Operations Specialist"), dates: { cs: "11/2022 – 05/2023", en: "Nov 2022 – May 2023" } },
+        head: { title: same("Application Operations Specialist"), dates: { cs: "11/2022 - 05/2023", en: "Nov 2022 - May 2023" } },
         intro: {
           cs: "Věnoval jsem se provozu a technické podpoře Portálu občana a jeho přihlašovacích služeb. Zajišťoval jsem řešení uživatelských i provozních požadavků, správu serverových prostředí a spolupráci s technickými týmy při zajišťování dostupnosti a spolehlivosti služeb.",
           en: "I worked on operations and technical support for the Citizen Portal and its sign-in services. I handled user and operational requests, administered server environments and worked with technical teams to keep the services available and reliable.",
         },
         points: [
-          pt("Aplikační podpora L2", "podpora uživatelů a institucionálních zákazníků – diagnostika chyb Portálu občana a problémů s přihlašováním.",
-            "L2 application support", "supporting users and institutions – diagnosing Citizen Portal errors and authentication issues."),
+          pt("Aplikační podpora L2", "podpora uživatelů a institucionálních zákazníků - diagnostika chyb Portálu občana a problémů s přihlašováním.",
+            "L2 application support", "supporting users and institutions - diagnosing Citizen Portal errors and authentication issues."),
           pt("Serverová infrastruktura", "provozní správa prostředí Windows Server a Linux a souvisejících SQL databází.",
             "Server infrastructure", "operating Windows Server and Linux environments and the SQL databases behind them."),
           pt("Incident a Service Management", "monitoring, evidence a řešení provozních incidentů, servisních požadavků a plánovaných odstávek.",
@@ -183,7 +183,7 @@ export const JOBS: Job[] = [
   {
     key: "mycom",
     year: "2021",
-    dates: { cs: "12/2021 – 11/2022", en: "Dec 2021 – Nov 2022" },
+    dates: { cs: "12/2021 - 11/2022", en: "Dec 2021 - Nov 2022" },
     company: same("MyCom Solutions"),
     role: same("IT Infrastructure Specialist"),
     summary: {
@@ -213,8 +213,8 @@ export const JOBS: Job[] = [
   {
     key: "noc",
     year: "2021",
-    dates: { cs: "02/2021 – 12/2021", en: "Feb 2021 – Dec 2021" },
-    company: { cs: "Národní očkovací centrum ÚVN – O2 universum", en: "National Vaccination Centre ÚVN – O2 universum" },
+    dates: { cs: "02/2021 - 12/2021", en: "Feb 2021 - Dec 2021" },
+    company: { cs: "Národní očkovací centrum ÚVN - O2 universum", en: "National Vaccination Centre ÚVN - O2 universum" },
     role: same("IT Operations Consultant"),
     summary: {
       cs: "IT provoz pracovišť, zařízení a databáze očkovacího centra během 131 dnů krizového režimu.",
@@ -313,7 +313,7 @@ export function Experience() {
                         <p><L {...sub.intro} /></p>
                         <ul className={s.points}>
                           {sub.points.map((p, k) => (
-                            <li key={k}><strong><L {...p.k} /></strong> – <L {...p.t} /></li>
+                            <li key={k}><strong><L {...p.k} /></strong> - <L {...p.t} /></li>
                           ))}
                         </ul>
                         <div className={s.skills}>
