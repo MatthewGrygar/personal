@@ -87,3 +87,4 @@
 
 /* certifications: one quiet line under the job list */
 .certs { margin-top: 48px; display: flex; flex-direction: column; gap: 12px; }
+.certs h3.skillsH { font-family: inherit; }
