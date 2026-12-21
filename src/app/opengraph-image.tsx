@@ -24,7 +24,7 @@ export default async function Image() {
               Rozumím lidem i technologiím<span style={{ color: "#3F38FC" }}>.</span>
             </div>
             <div style={{ display: "flex", marginTop: 22, paddingTop: 16, borderTop: "3px solid #000", fontSize: 20, marginBottom: 40 }}>
-              Projektové a provozní řízení · Account management · IT a digitální služby
+              Service Ownership · Major Incident Management · Identity & Access Management
             </div>
           </div>
           <div style={{ display: "flex", height: 18, background: "#3F38FC", margin: "0 -56px" }} />

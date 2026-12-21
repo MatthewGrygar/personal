@@ -28,22 +28,22 @@ export function Hero() {
               </p>
               <p className={s.lead}>
                 <L
-                  cs="Nejvíc přináším tam, kde je potřeba spojit technické porozumění se schopností vést lidi i projekty. Nápady převádím do jasných plánů a plány do funkčních řešení."
-                  en="I add the most where technical understanding has to meet the ability to lead people and projects. I turn ideas into clear plans, and plans into working solutions."
+                  cs="IT Service & Operations profesionál s 5 lety provozu kritických služeb v bankách a státní správě. Vedu P1 / Major incidenty, koordinuji změny, týmy a dodavatele, hlídám SLA a navrhuji procesy podpory. Specializace na Identity & Access Management. Mířím na role Technical / Business Service Owner."
+                  en="IT service & operations professional with 5 years running critical services in banking and the public sector. I lead P1 / major incidents, coordinate changes, teams and vendors, keep SLAs and design support processes. IAM specialist targeting Technical / Business Service Owner roles."
                 />
               </p>
             </div>
             <div className={s.facts}>
               <p className={s.status}>
-                <strong><L cs="Otevřený novým příležitostem" en="Open to new opportunities" /></strong>
-                <span className={s.place}><L cs="Praha · Hybrid i remote · Spolupráce na IČO" en="Prague · Hybrid or remote · Also as a contractor" /></span>
+                <strong><L cs="Otevřený rolím Service Owner" en="Open to Service Owner roles" /></strong>
+                <span className={s.place}><L cs="Praha · Hybrid i remote · IČO i HPP" en="Prague · Hybrid or remote · Contract or employee" /></span>
               </p>
               <p className="sr"><L cs="Kam směřuji:" en="Where I’m heading:" /></p>
               <ul className={s.dirList}>
-                <li><L cs="Projektové a provozní řízení" en="Project and operations management" /></li>
-                <li>Account management</li>
-                <li>Business / Service ownership</li>
-                <li><L cs="IT a digitální služby" en="IT and digital services" /></li>
+                <li><L cs="Service ownership – SLA, reporting, roadmapa" en="Service ownership – SLAs, reporting, roadmap" /></li>
+                <li>Major Incident & Problem Management</li>
+                <li><L cs="Change Management a koordinace dodavatelů" en="Change Management & vendor coordination" /></li>
+                <li>Identity & Access Management (IAM / IGA)</li>
               </ul>
             </div>
             <div className={s.ctas}>
@@ -53,10 +53,10 @@ export function Hero() {
               </div>
               <div className={s.small}>
                 {/* one link per language; the inactive one is hidden like any other <L> text */}
-                <a data-l="cs" href="/cv-matthew-grygar.pdf" download="Matthew-Grygar-zivotopis.pdf">
+                <a data-l="cs" href="/cv-matthew-grygar.pdf" download="Matthew-Grygar-zivotopis-2026.pdf">
                   Stáhnout životopis <Down />
                 </a>
-                <a data-l="en" href="/cv-matthew-grygar-en.pdf" download="Matthew-Grygar-CV.pdf">
+                <a data-l="en" href="/cv-matthew-grygar-en.pdf" download="Matthew-Grygar-CV-2026.pdf">
                   Download CV <Down />
                 </a>
                 <a href={LINKEDIN} target="_blank" rel="noopener">

@@ -2,16 +2,16 @@ import { L, type Bi } from "./L";
 import s from "./About.module.css";
 
 const FIGS: { fig: Bi; short?: string; unit: Bi; text: Bi }[] = [
-  { fig: { cs: "10", en: "10" }, unit: { cs: "let", en: "years" }, text: { cs: "u divadla mě naučilo profesionální komunikaci a vystupování.", en: "in theatre taught me professional communication and presenting." } },
-  { fig: { cs: "130+", en: "130+" }, unit: { cs: "hráčů", en: "players" }, text: { cs: "se aktivně účastnilo turnajů v Grail Series, které jsem organizoval.", en: "took part in the Grail Series tournaments I organised." } },
-  { fig: { cs: "300+", en: "300+" }, unit: { cs: "terminálů", en: "terminals" }, text: { cs: "výdejních boxů, u kterých jsem koordinoval provoz a řešil incidenty.", en: "of parcel lockers whose operation I coordinated." } },
+  { fig: { cs: "4+", en: "4+" }, unit: { cs: "roky", en: "years" }, text: { cs: "provozu a podpory kritických služeb v bankách a státní správě.", en: "of operating and supporting critical services in banking and the public sector." } },
+  { fig: { cs: "~10", en: "~10" }, unit: { cs: "P1 incidentů", en: "P1s" }, text: { cs: "velkých výpadků, jejichž řešení jsem vedl od eskalace po obnovu služby.", en: "major outages I led from escalation to service restoration." } },
+  { fig: { cs: "300+", en: "300+" }, unit: { cs: "boxů", en: "lockers" }, text: { cs: "výdejní síť, kde jsem navrhl model podpory L0–L3 se SLA a eskalacemi.", en: "parcel network where I designed an L0–L3 support model with SLAs." } },
   {
     fig: { cs: "550 000+", en: "550,000+" },
     short: "550k+",
     unit: { cs: "lidí", en: "people" },
     text: {
-      cs: "prošlo Národním očkovacím centrem v době, kdy jsem pomáhal zajišťovat jeho IT provoz.",
-      en: "passed through the National Vaccination Centre while I was helping run its IT operations.",
+      cs: "prošlo Národním očkovacím centrem v době, kdy jsem zajišťoval jeho IT provoz.",
+      en: "went through the National Vaccination Centre while I ran its IT operations.",
     },
   },
 ];
@@ -19,26 +19,26 @@ const FIGS: { fig: Bi; short?: string; unit: Bi; text: Bi }[] = [
 const AREAS: { rn: string; title: Bi; body: Bi }[] = [
   {
     rn: "I.",
-    title: { cs: "Lidé a komunikace", en: "People and communication" },
+    title: { cs: "Service Management", en: "Service Management" },
     body: {
-      cs: "Dokážu propojovat technické týmy, byznys i klienty. Jsem zvyklý komunikovat napříč odděleními, hledat společnou řeč a předávat složité informace srozumitelně. Věřím, že dobrá komunikace není jen o předávání informací, ale především o vzájemném porozumění a spolupráci.",
-      en: "I connect technical teams, the business and clients. I’m used to communicating across departments, finding common ground and explaining complex things clearly. I believe good communication isn’t just about passing information on – above all it’s about mutual understanding and working together.",
+      cs: "Řídím provoz služeb podle ITIL – incident, problem a change management, P1 / Major incidenty, root cause analýza, SLA a service reporting. Navrhuji procesy podpory L0–L3 a jako admin nastavuji Jiru (workflow, SLA, dashboardy) a Confluence.",
+      en: "I run services the ITIL way – incident, problem and change management, P1 / major incidents, root cause analysis, SLAs and service reporting. I design L0–L3 support processes and administer Jira (workflows, SLAs, dashboards) and Confluence.",
     },
   },
   {
     rn: "II.",
-    title: { cs: "Projekty a provoz", en: "Projects and operations" },
+    title: { cs: "Stakeholdeři a dodavatelé", en: "Stakeholders & vendors" },
     body: {
-      cs: "Umím převzít vedení řešení i ve chvílích, kdy jde o čas. Mám zkušenosti s řízením kritických provozních incidentů, koordinací týmů i projektů. Dokážu určit priority, propojit správné lidi a dovést řešení do konce. Zároveň se věnuji nastavování procesů a organizaci efektivního fungování podpory.",
-      en: "I can take the lead when time is critical. I’ve managed critical operational incidents and coordinated teams and projects. I set priorities, bring the right people together and see the fix through to the end. I also set up processes and organise support so that it runs efficiently.",
+      cs: "Komunikuji s byznysem, managementem a dodavateli. Vedu krizovou komunikaci při výpadcích, upřesňuji požadavky se zákazníkem, připravuji status a reporty pro management a zaškoluji kolegy.",
+      en: "I work with the business, management and vendors. I lead crisis communication during outages, clarify requirements with the customer, prepare status reports for management and train colleagues.",
     },
   },
   {
     rn: "III.",
-    title: { cs: "Technologie a byznys", en: "Technology and business" },
+    title: { cs: "Identity & Access Management", en: "Identity & Access Management" },
     body: {
-      cs: "Technologiím rozumím z praxe, ale zajímá mě i jejich skutečný přínos. Mám zkušenosti s enterprise prostředím, IBM technologiemi i IT provozem menších firem. Dokážu se zorientovat v technických souvislostech, pochopit potřeby organizace a hledat řešení, která fungují nejen technicky, ale i v každodenním provozu.",
-      en: "I understand technology from hands-on work, but I care just as much about the value it actually brings. I’ve worked in enterprise environments, with IBM technologies and in IT operations for smaller companies. I can find my way around the technical context, understand what an organisation needs and look for solutions that work not only technically but also in everyday operations.",
+      cs: "Specializuji se na IAM / IGA – IBM ISVG, ISIM / ITIM, TDI / SDI, LDAP, Active Directory, recertifikace, RBAC, SoD, SSO, MFA a PAM (CyberArk). Opírám se o ISO/IEC 27001, ISO/IEC 27005, NIS2 / ZoKB a GDPR; technicky se pohybuji v RHEL / Linux, Windows Server, WebSphere, IBM Db2 a MS SQL.",
+      en: "I specialise in IAM / IGA – IBM ISVG, ISIM / ITIM, TDI / SDI, LDAP, Active Directory, recertification, RBAC, SoD, SSO, MFA and PAM (CyberArk). I work to ISO/IEC 27001, ISO/IEC 27005, NIS2 and GDPR; technically I’m at home in RHEL / Linux, Windows Server, WebSphere, IBM Db2 and MS SQL.",
     },
   },
 ];
