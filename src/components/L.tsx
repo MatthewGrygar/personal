@@ -6,8 +6,8 @@ export type Bi = { cs: ReactNode; en: ReactNode };
 export function L({ cs, en }: Bi) {
   return (
     <>
-      <span data-l="cs">{cs}</span>
-      <span data-l="en">{en}</span>
+      <span data-l="cs" lang="cs">{cs}</span>
+      <span data-l="en" lang="en">{en}</span>
     </>
   );
 }

@@ -53,10 +53,10 @@ export function Hero() {
               </div>
               <div className={s.small}>
                 {/* one link per language; the inactive one is hidden like any other <L> text */}
-                <a data-l="cs" href="/cv-matthew-grygar.pdf" download="Matthew-Grygar-zivotopis-2026.pdf">
+                <a data-l="cs" lang="cs" href="/cv-matthew-grygar.pdf" download="Matthew-Grygar-zivotopis-2026.pdf">
                   Stáhnout životopis <Down />
                 </a>
-                <a data-l="en" href="/cv-matthew-grygar-en.pdf" download="Matthew-Grygar-CV-2026.pdf">
+                <a data-l="en" lang="en" href="/cv-matthew-grygar-en.pdf" download="Matthew-Grygar-CV-2026.pdf">
                   Download CV <Down />
                 </a>
                 <a href={LINKEDIN} target="_blank" rel="noopener">
