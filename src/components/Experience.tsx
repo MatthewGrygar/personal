@@ -29,15 +29,15 @@ const pt = (kcs: string, tcs: string, ken: string, ten: string): Point => ({ k: 
 
 export const JOBS: Job[] = [
   {
-    key: "trask-dms",
-    year: "2026",
-    dates: { cs: <>04/2026 - <em>současnost</em></>, en: <>Apr 2026 - <em>present</em></> },
+    key: "trask",
+    year: "2025",
+    dates: { cs: <>01/2025 - <em>současnost</em></>, en: <>Jan 2025 - <em>present</em></> },
     current: true,
     company: same("Trask"),
-    role: same("System Engineer · Application Operations & Change Management"),
+    role: same("System Engineer"),
     summary: {
-      cs: "Provoz dokumentového systému (DMS) pro MONETA Money Bank end to end - incidenty, změny a týdenní status služby pro vedení banky.",
-      en: "Running the document management system (DMS) for MONETA Money Bank end to end - incidents, changes and a weekly service status for bank management.",
+      cs: "Provoz podnikových IBM řešení pro banky - odpovědnost za chod služby, incidenty, změny a komunikaci se zákazníkem.",
+      en: "Operating enterprise IBM solutions for banks - accountable for service health, incidents, changes and customer communication.",
     },
     badge: {
       cs: "Regulované bankovní prostředí se zvýšenými požadavky na bezpečnost, dostupnost služeb a řízení provozních změn.",
@@ -45,7 +45,7 @@ export const JOBS: Job[] = [
     },
     subs: [
       {
-        head: { title: { cs: "DMS / MONETA Money Bank", en: "DMS / MONETA Money Bank" }, dates: { cs: "04/2026 - současnost", en: "Apr 2026 - present" } },
+        head: { title: same("DMS / MONETA Money Bank · Application Operations & Change Management"), dates: { cs: "04/2026 - současnost", en: "Apr 2026 - present" } },
         intro: {
           cs: "Provoz dokumentového systému (DMS) pro MONETA Money Bank end to end - L2/L3 incidenty a root cause analýza (RHEL, IBM Db2), koordinace změn s vývojem a každý týden status, report a roadmapa služby pro vedení banky.",
           en: "Running the document management system (DMS) for MONETA Money Bank end to end - L2/L3 incidents and root cause analysis (RHEL, IBM Db2), change coordination with development, weekly service status, reporting and roadmap for bank management.",
@@ -60,25 +60,8 @@ export const JOBS: Job[] = [
         ],
         tags: ["Service Reporting", "Incident & Problem Mgmt", "Change Management", "RCA", "Stakeholder Management", "IBM Db2 · RHEL"],
       },
-    ],
-  },
-  {
-    key: "trask-iam",
-    year: "2025",
-    dates: { cs: "01/2025 - 03/2026", en: "Jan 2025 - Mar 2026" },
-    company: same("Trask"),
-    role: same("System Engineer · Identity & Access Management"),
-    summary: {
-      cs: "Provoz IAM / IGA pro ČSOB na platformě IBM - recertifikace, SoD a procesy joiner-mover-leaver.",
-      en: "IAM / IGA operations for ČSOB on the IBM platform - recertification campaigns, SoD and joiner-mover-leaver processes.",
-    },
-    badge: {
-      cs: "Regulované bankovní prostředí se zvýšenými požadavky na bezpečnost a řízení přístupů.",
-      en: "Regulated banking environment with heightened requirements for security and access control.",
-    },
-    subs: [
       {
-        head: { title: same("IDM / ČSOB"), dates: { cs: "01/2025 - 03/2026", en: "Jan 2025 - Mar 2026" } },
+        head: { title: same("IDM / ČSOB · Identity & Access Management"), dates: { cs: "01/2025 - 03/2026", en: "Jan 2025 - Mar 2026" } },
         intro: {
           cs: "Provoz IAM / IGA pro ČSOB: IBM ISVG / ISIM, TDI / SDI, LDAP, Active Directory, WebSphere, IBM Db2. Recertifikace, SoD a procesy joiner-mover-leaver.",
           en: "IAM / IGA operations for ČSOB - IBM ISVG / ISIM, TDI / SDI, LDAP, Active Directory, WebSphere, IBM Db2; recertification campaigns, SoD and joiner-mover-leaver processes.",
